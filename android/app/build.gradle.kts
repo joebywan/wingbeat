@@ -101,6 +101,6 @@ android {
 dependencies {
     implementation("androidx.webkit:webkit:1.17.0")
     implementation("androidx.activity:activity:1.13.0")
-    implementation("androidx.core:core:1.17.0")
+    implementation("androidx.core:core:1.20.0")
     implementation("androidx.work:work-runtime:2.10.0")
 }
